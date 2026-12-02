@@ -45,7 +45,7 @@ const About = () => {
                    <TextGenerateEffect  text= "I work primarily with JavaScript and Typescript, and I enjoy architecting applications using React and Node.js, NextJs ."
                    />
 
-                    <TextGenerateEffect  text= "I love turning abstract ideas into working prototypes, and I thrive in collaborative environments where learning never stops."
+                    <TextGenerateEffect  text= "I love turning abstract ideas into working prototypes, and I do my best work close to the customer: discovering needs, iterating in the open, and learning something new from every deployment."
                     />
 
                 </span>

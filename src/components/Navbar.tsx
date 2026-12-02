@@ -29,7 +29,7 @@ export function Navbar() {
 
     const handleDownloadResume = () => {
         
-        const resumeUrl = "https://drive.google.com/file/d/1k6lc8TNwvmb7i8bYE_J5yOpmfBvfED-t/view?usp=sharing"
+        const resumeUrl = "https://drive.google.com/file/d/19tQhU3rcS71M4XKmDS7_AZmLkg-IARpQ/view?usp=sharing"
         const link = document.createElement("a")
         link.href = resumeUrl
         link.download = "Bhupendra_Singh Resume.pdf"

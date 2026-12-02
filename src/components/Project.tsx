@@ -13,7 +13,7 @@ const projects = [
         description: "A full-stack travel booking application with user authentication, payment processing, and a responsive design. Built to handle high traffic with optimized performance.",
         image: "https://ik.imagekit.io/kwcpi2wl3/image.png?updatedAt=1760845805790",
         techStack: ["Next.js", "Node.js", "PostgreSQL", "Cloudinary"],
-        liveUrl: "https://www.triptohimalayas.in/",
+        liveUrl: "https://triptohimalayas.vercel.app/",
        
     },
     {
